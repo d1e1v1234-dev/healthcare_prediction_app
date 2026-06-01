@@ -32,4 +32,6 @@ Thumbs.db
 .idea/
 
 # Streamlit
-.streamlit/secrets.toml
+.streamlit/secrets.tomllos_model.pkl
+billing_model.pkl
+*.zip
